@@ -216,10 +216,11 @@ docs/
     make_report.py         builds the PDF report with reportlab
     make_testing_plan.py   builds the CSE-453 software testing plan
     figures/               the captured screenshots, as PNG
-
-CipherKeep-Project-Report.pdf        the written report (15 pages)
-CipherKeep-Software-Testing-Plan.pdf the testing plan for CSE-453 (26 pages)
 ```
+
+The two PDFs those scripts produce — `CipherKeep-Project-Report.pdf` (15 pages)
+and `CipherKeep-Software-Testing-Plan-<name>-<id>.pdf` (26 pages) — are generated
+locally and are deliberately not committed to the repository.
 
 The split matters: the engine can be tested without opening a window, and the
 interface never touches a key directly.
