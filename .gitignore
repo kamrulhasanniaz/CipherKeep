@@ -1,0 +1,16 @@
+# Python bytecode and caches -- these are build output, not source.
+__pycache__/
+*.py[cod]
+
+# Virtual environments, in case anyone makes one.
+.venv/
+venv/
+
+# Editors and IDEs.
+.vscode/
+.idea/
+*.swp
+
+# Windows cruft.
+Thumbs.db
+desktop.ini

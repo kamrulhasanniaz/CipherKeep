@@ -1,0 +1,9 @@
+# CipherKeep runtime dependencies
+#
+# Only one, and only for the AES engine and the key-derivation functions.
+# tkinter (the GUI) and hashlib (hashing) ship with Python itself.
+#
+# Install with:
+#     python -m pip install -r requirements.txt
+
+cryptography>=41.0
